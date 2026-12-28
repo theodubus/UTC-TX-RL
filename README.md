@@ -41,4 +41,4 @@ La méthodologie, les choix de modélisation et les résultats détaillés sont 
 
 ## Licence
 
-[MIT](LICENSE) — [theodubus](https://github.com/theodubus/) & [sacha-sz](https://github.com/sacha-sz)
+[GPL-3.0](LICENSE) — [theodubus](https://github.com/theodubus/) & [sacha-sz](https://github.com/sacha-sz)
